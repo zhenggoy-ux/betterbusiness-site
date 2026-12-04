@@ -209,3 +209,12 @@ tbody tr:last-child > * { border-bottom: 0; }
 .payment-pending strong { font-size: 1rem; }
 .payment-pending span { font-size: .875rem; }
 @media (max-width: 35rem) { .payment-methods { grid-template-columns: 1fr; } }
+
+/* Payment choices: readable brand marks with a separate instruction line. */
+.payment-methods > .payment-choice { flex-direction: column; gap: .75rem; min-width: 0; min-height: 7.5rem; background: #fff; color: #143b39; border: 1px solid #a8c3bd; border-radius: .65rem; box-shadow: 0 2px 6px #123b3610; padding: 1.1rem .8rem; }
+.payment-methods > .payment-choice:hover { background: #f1f8f5; border-color: #16594f; box-shadow: 0 4px 12px #123b361a; }
+.pay-brands { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem 1rem; width: 100%; }
+.pay-brand { display: inline-flex; align-items: center; gap: .35rem; font-size: .9rem; font-weight: 700; white-space: nowrap; }
+.pay-brand img { display: block; width: 28px; height: 28px; object-fit: contain; }
+.pay-brand img.apple-pay-logo { width: 58px; height: 38px; }
+.pay-caption { display: block; font-size: .82rem; font-weight: 500; color: #48635e; line-height: 1.4; text-align: center; }
