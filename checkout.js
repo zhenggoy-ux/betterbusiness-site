@@ -27,5 +27,10 @@
   language.type = 'hidden';
   language.name = 'lang';
   form.append(language);
+  document.getElementById('paypal-payment').addEventListener('click', () => {
+    updateTotal();
+    if (!form.reportValidity() || form.querySelector('button').disabled) return;
+    window.location.assign('https://www.paypal.com/ncp/payment/PB9YXXZB47V58');
+  });
   updateTotal();
 })();
